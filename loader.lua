@@ -1,6 +1,3 @@
--- c:\Users\Sambo\Downloads\menu\menu\menu\lucid\loader.lua
--- Luau / loader.lua / Roblox Universal Client Loader & Work.ink Unique Key System
--- Universal Game Detection Router & Work.ink Per-User Token Verification
 
 local Players = game:GetService("Players")
 local HttpService = game:GetService("HttpService")
