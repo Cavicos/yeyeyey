@@ -45,12 +45,12 @@ local SUPPORTED_GAMES = {
     [142823291] = {
         Name = "Murder Mystery 2",
         LocalPath = "lucid/lucid_mm2.lua",
-        RemoteUrl = "https://raw.githubusercontent.com/YourRepo/lucid/main/lucid_mm2.lua"
+        RemoteUrl = "https://raw.githubusercontent.com/Cavicos/yeyeyey/refs/heads/main/lucid_mm2.lua"
     },
     [335132778] = {
         Name = "Murder Mystery 2 (Lobby)",
         LocalPath = "lucid/lucid_mm2.lua",
-        RemoteUrl = "https://raw.githubusercontent.com/YourRepo/lucid/main/lucid_mm2.lua"
+        RemoteUrl = "https://raw.githubusercontent.com/Cavicos/yeyeyey/refs/heads/main/lucid_mm2.lua"
     }
 }
 
